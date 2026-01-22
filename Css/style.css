@@ -1,180 +1,71 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: "Segoe UI", sans-serif;
-}
+/* ========================= */
+/* DARK MODE STYLES */
+/* ========================= */
 
-body {
-    background: #f4f6f8;
-    color: #333;
+body.dark {
+    background: #121212;
+    color: #e0e0e0;
 }
 
 /* Header */
-header {
-    background: linear-gradient(135deg, #4CAF50, #2E8B57);
-    color: white;
-    padding: 30px;
-    text-align: center;
+body.dark header {
+    background: linear-gradient(135deg, #1b5e20, #0f3d2e);
 }
 
-header h1 {
-    font-size: 2.5rem;
+/* Cards */
+body.dark .card,
+body.dark .records,
+body.dark footer,
+body.dark .info-box {
+    background: #1e1e1e;
+    color: #e0e0e0;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
 }
 
-header p {
-    margin-top: 8px;
-    opacity: 0.9;
+/* Card text */
+body.dark .value {
+    color: #66bb6a;
 }
 
-/* Dashboard */
-.dashboard {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 20px;
-    padding: 30px;
+body.dark .card span {
+    color: #aaa;
 }
 
-/* Card */
-.card {
-    background: white;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
-    transition: transform 0.3s ease;
+/* Progress background */
+body.dark .progress {
+    background: #333;
 }
 
-.card:hover {
-    transform: translateY(-5px);
+/* Table */
+body.dark th {
+    background: #2e7d32;
 }
 
-.card h2 {
-    font-size: 1.2rem;
-    margin-bottom: 10px;
+body.dark td {
+    border-bottom: 1px solid #333;
 }
 
-.value {
-    font-size: 2rem;
-    font-weight: bold;
-    color: #4CAF50;
-    margin-bottom: 15px;
+body.dark tr:hover {
+    background: #2a2a2a;
 }
 
-/* Progress Bar */
-.progress {
-    background: #e0e0e0;
+/* Info box headings */
+body.dark .info-box h3,
+body.dark .records h2 {
+    color: #66bb6a;
+}
+
+/* Button (Theme Toggle) */
+#themeToggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    border: none;
     border-radius: 20px;
-    height: 12px;
-    margin-bottom: 8px;
-    overflow: hidden;
-}
-
-.progress-bar {
-    height: 100%;
-    border-radius: 20px;
-}
-
-/* Individual Progress */
-.steps {
-    width: 85%;
-    background: #4CAF50;
-}
-
-.calories {
-    width: 75%;
-    background: #FF9800;
-}
-
-.water {
-    width: 60%;
-    background: #2196F3;
-}
-
-.workout {
-    width: 70%;
-    background: #9C27B0;
-}
-
-.card span {
-    font-size: 0.85rem;
-    color: #777;
-}
-
-/* Footer */
-footer {
-    text-align: center;
-    padding: 15px;
-    background: #fff;
-    font-size: 0.85rem;
-    color: #666;
-}
-/* Records Section */
-.records {
-    background: #ffffff;
-    margin: 30px;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
-}
-
-.records h2 {
-    text-align: center;
-    margin-bottom: 20px;
-    color: #4CAF50;
-}
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-th, td {
-    padding: 12px;
-    text-align: center;
-    border-bottom: 1px solid #ddd;
-}
-
-th {
-    background: #4CAF50;
+    cursor: pointer;
+    background: #333;
     color: white;
-}
-
-tr:hover {
-    background: #f2f2f2;
-}
-/* Login + Info Layout */
-.login-container {
-    display: flex;
-    gap: 30px;
-    align-items: flex-start;
-}
-
-/* Info Box (Right Side) */
-.info-box {
-    background: white;
-    padding: 20px;
-    width: 350px;
-    border-radius: 12px;
-    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-}
-
-.info-box h3 {
-    color: #4CAF50;
-    margin-top: 10px;
-    margin-bottom: 5px;
-}
-
-.info-box p {
-    font-size: 0.9rem;
-    margin-bottom: 10px;
-}
-
-.info-box ul {
-    padding-left: 18px;
-    margin-bottom: 10px;
-}
-
-.info-box ul li {
-    font-size: 0.9rem;
-    margin-bottom: 4px;
+    font-size: 14px;
+    z-index: 1000;
 }
